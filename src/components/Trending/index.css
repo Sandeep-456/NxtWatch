@@ -1,0 +1,35 @@
+* {
+  font-family: 'Roboto';
+}
+.treanding-bg-container {
+  min-height: 100vh;
+}
+.sidebar-trending-video {
+  display: flex;
+  justify-content: space-between;
+}
+.treanding-videos-container {
+  margin-top: 10vh;
+  margin-left: 20vw;
+}
+
+.trending-logo {
+  color: #ff0000;
+  font-size: 50px;
+}
+.loader-video-details-container {
+  min-height: 90vh;
+  width: 80vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@media (max-width: 768px) {
+  .treanding-videos-container {
+    margin-left: 0px;
+    width: 100%;
+  }
+  .trending-logo {
+    font-size: 30px;
+  }
+}

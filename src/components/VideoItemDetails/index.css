@@ -1,0 +1,132 @@
+.sidebar-video-container {
+  display: flex;
+  justify-content: space-between;
+}
+.detailed-video-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 70vh;
+  padding: 30px;
+}
+.video-player {
+  width: 100%;
+  height: 500px;
+}
+.video-details-content-card {
+  margin-top: 15px;
+}
+.views-likes-container {
+  display: flex;
+  align-items: center;
+  margin: 0px;
+  justify-content: space-between;
+}
+.views-published-conatiner {
+  display: flex;
+  align-items: center;
+}
+.video-card-content {
+  margin-right: 15px;
+  color: #64748b;
+  font-weight: 500;
+  font-size: 15px;
+}
+.icon-name {
+  color: #64748b;
+  font-size: 15px;
+  font-weight: 600;
+  margin-right: 15px;
+  margin-top: 5px;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+.reaction-icon {
+  margin-right: 5px;
+  font-size: 20px;
+  color: #64748b;
+}
+.like-dislike-container {
+  display: flex;
+}
+.hr-line {
+  width: 100%;
+  border: solid 1px #94a3b8;
+}
+.video-description-content {
+  display: flex;
+  margin-top: 30px;
+}
+.video-profile-img {
+  width: 60px;
+  height: 60px;
+  margin-right: 20px;
+  margin-top: 10px;
+}
+.video-card-subscriber {
+  color: #64748b;
+  font-size: 13px;
+}
+.video-card-description {
+  color: #212121;
+  font-size: 17px;
+}
+.change-color {
+  color: #2563eb;
+  font-size: 17px;
+  font-weight: 600;
+}
+.selectedIcon {
+  color: #2563eb;
+}
+.profile-container {
+  display: none;
+}
+@media (max-width: 768px) {
+  .detailed-video-container {
+    padding: 10px;
+  }
+  .video-player {
+    height: 250px;
+  }
+  .video-details-content-card {
+    margin-top: 0px;
+  }
+  .views-likes-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .video-card-content {
+    font-size: 13px;
+    margin-bottom: 0px;
+  }
+  .like-dislike-container {
+    align-items: flex-start;
+  }
+  .icon-name {
+    font-size: 14px;
+  }
+  .video-description-content {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+  }
+  .video-profile-img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+  .video-card-subscriber {
+    font-size: 12px;
+    margin: 5px;
+  }
+  .profile-container {
+    display: flex;
+  }
+  .md {
+    display: none;
+  }
+}

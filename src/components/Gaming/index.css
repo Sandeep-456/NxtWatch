@@ -1,0 +1,36 @@
+* {
+  font-family: 'Roboto';
+}
+.Gaming-bg-container {
+  min-height: 100vh;
+}
+.sidebar-gaming-video-container {
+  display: flex;
+  justify-content: space-between;
+}
+.gaming-video-container {
+  margin-top: 10vh;
+  margin-left: 20vw;
+  width: 100%;
+}
+
+.gaming-logo {
+  color: #ff0000;
+  font-size: 50px;
+}
+.loader-video-details-container {
+  min-height: 90vh;
+  width: 80vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@media (max-width: 768px) {
+  .gaming-video-container {
+    margin-left: 0px;
+    width: 100%;
+  }
+  .gaming-logo {
+    font-size: 30px;
+  }
+}

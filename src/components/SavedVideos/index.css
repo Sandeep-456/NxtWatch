@@ -1,0 +1,52 @@
+* {
+  font-family: 'Roboto';
+}
+.savedVideos-bg-container {
+  min-height: 100vh;
+}
+.sidebar-saved-videos {
+  display: flex;
+  justify-content: space-between;
+}
+.savedVideos-videos {
+  margin-top: 10vh;
+  margin-left: 20vw;
+  width: 80vw;
+}
+.savedVideos-logo {
+  color: #ff0000;
+  font-size: 50px;
+}
+.noSaved-videos-img {
+  margin-bottom: 30px;
+  width: 50%;
+}
+.no-saved-videos-heading {
+  color: #000000;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 5px;
+}
+.no-saved-videos-note {
+  color: #616e7c;
+  font-size: 20px;
+  line-height: 5px;
+}
+@media (max-width: 768px) {
+  .savedVideos-videos {
+    margin-left: 0px;
+    width: 100%;
+  }
+  .noSaved-videos-img {
+    width: 90%;
+  }
+  .savedVideos-logo {
+    font-size: 30px;
+  }
+  .no-saved-videos-note {
+    font-size: 14px;
+  }
+  .savedVideos-logo {
+    font-size: 30px;
+  }
+}

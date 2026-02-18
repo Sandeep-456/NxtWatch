@@ -1,0 +1,7 @@
+.not-found-bg-container {
+  min-height: 90vh;
+}
+.sidebar-container {
+  display: flex;
+  justify-content: space-between;
+}

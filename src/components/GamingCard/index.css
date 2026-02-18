@@ -1,0 +1,27 @@
+.gaming-card {
+  width: 31%;
+  margin-top: 30px;
+  margin-bottom: 60px;
+}
+.gaming-thumbnail-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.gaming-views {
+  color: #616e7c;
+  font-size: 18px;
+  font-weight: 500;
+}
+@media (max-width: 768px) {
+  .gaming-card {
+    margin-top: 14px;
+    margin-bottom: 30px;
+  }
+  .gaming-thumbnail-img {
+    height: 70%;
+  }
+  .gaming-views {
+    font-size: 12px;
+  }
+}
